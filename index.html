@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Interview Questions</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <h1><ins>CSS Interview Question P-1</ins></h1>
+    <p> Q1. Difference between flex row and column:<br>
+    Ans.
+   (A). <ins>flex-direction: row</ins>	:-<br>
+    Property:-<br>	
+    1.Layout direction:-Items are placed horizontally (left to right).	<br>
+    2.Main axis:- Horizontal axis.<br>
+    3.Cross axis:-Vertical axis.<br>	
+    4.Example:-	flex-direction: row;<br><br>
+
+(B).<ins>flex-direction: column</ins>:-<br>
+    Property:-<br>	
+    1.Layout direction:-Items are placed vertically (top to bottom).<br>
+    2.Main axis:- Vertical axis.<br>
+    3.Cross axis:-Horizontal axis.<br>
+    4.Example:-   flex-direction: column;<br>
+     <h2>Flex row Example</h2>
+   <div class="container">
+    <div class="box">1</div>
+    <div class="box"> 2</div>
+    <div class="box">3</div>
+   </div>
+   <h2>Flex Column Example</h2>
+      <div class="container2">
+    <div class="card">1</div>
+    <div class="card"> 2</div>
+    <div class="card">3</div>
+   </div>
+   </p>
+
+   <p>Q2.Explain inline , internal and external stylesheet:<br><br>
+      Ans. (A).Type:-<br>
+      Inline:-Inside an HTML tag.<br>
+      syntax:- (style="color:red;")Text<br>
+      Best for:-Small or one-time changes.<br><br>
+
+      (B).Type:-<br>
+      Internal:-Inside (style) tag in HTML (head).<br>
+      syntax:-(style) p {color:red;} (/style)<br>
+      Best for:-Single-page styling.<br><br>
+
+      (c).Type:-<br>
+      Outline:-In a separate .css file linked using (link).<br>
+      syntax:-(link rel="stylesheet" href="style.css")<br>
+      Best for:-Large websites, reusable styles.
+
+
+
+
+   </p>
+
+   <p>
+    Q3.Justify-content allows you to do what?<br>
+    Ans.It controls how flex items are aligned along the main axis (horizontal if row, vertical if column).<br>
+    1. flex-start:-Items align at the start<br>
+    2.flex-end:-Items align at the end.<br>
+    3.center:-Items centered<br>
+    4.space-between:-Equal space between items.<br>
+    5.space-around:-Equal space around items.<br>
+    6.space-evenly:-Equal space between and around all items<br>
+
+    Example:-<br>
+    <div class="border">
+    <h4>Justify Content Example</h4>
+    <div class="row1">
+        <div class="hub"></div>
+        <div class="hub"></div>
+        <div class="hub"></div>
+    </div>
+    <div class="row2">
+        <div class="hu"></div>
+        <div class="hu"></div>
+        <div class="hu"></div>
+    </div>
+    <div class="row3">
+        <div class="h"></div>
+        <div class="h"></div>
+        <div class="h"></div>
+    </div>
+</div>
+   </p>
+
+   <p>
+    Q4.Difference between absolute and relative positioning.<br><br>
+    Ans.(1).<ins>position: absolute</ins><br>
+    Property:-<br>
+    (a).Position reference:-Positioned relative to the nearest positioned ancestor (or (body) if none).<br>
+    (b).Effect on layout:-Removed from normal flow.<br>
+    (c).Use case:-For elements that need exact placement (like popups).<br><br>
+
+    (2).<ins>position: relative</ins><br>
+    (a).Position reference:-Positioned relative to its original position in normal flow.<br>
+    (b).Effect on layout:-Keeps space in layout.<br>
+    (c).Use case:-For slightly moving an element from its normal spot.<br>
+    
+    
+</p>
+<p>
+ Q5.What is the z-index in CSS?
+<br><br>
+Ans.z-index controls the stacking order of elements that overlap (which element appears on top).<br>
+(a).Higher z-index = element appears above others.<br>
+(b).Works only on positioned elements (relative, absolute, fixed, sticky).<br>
+Example:<br>
+
+.box1 { position: absolute; z-index: 1; }
+.box2 { position: absolute; z-index: 2; }    
+</p>
+
+<p>
+Q6.What is the difference between padding and margin?<br><br>
+Ans.(1).<ins>Padding:-</ins><br><br>
+Property:-<br>
+(a).What it affects:-Space inside the element (between content and border).<br>
+(b).Visible background:-Background color is visible in padding.<br>
+(c).Example:-padding: 20px;<br><bR>
+
+(2).<ins>Margin:-</ins><br><br>
+Property:-<br>
+(a).What it affects:-Space outside the element (between elements).<br>
+(b).Visible background:-Background color is not visible in margin.<br>
+(c).Example:-margin: 20px;
+
+</p>
+
+
+
+</body>
+</html>
